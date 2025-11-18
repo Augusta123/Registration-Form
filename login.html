@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <link rel="stylesheet" href="login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="card-container">
+      <div class="left-panel-container">
+        <div class="left-panel-content">
+          <h2>Hello, Friend!</h2>
+          <p>Start your journey with us! If you're already a member, click below</p>
+        </div>
+
+        <div class="left-panel-btn">
+          <button class="btn" id="sign-up-btn">SIGN IN</button>
+        </div>
+      </div>
+
+      <!-- right panel -->
+      <form action="#" class="form-container">
+        <div class="mobile-view">
+          <div class="mobile-details">
+            <h3>Hello,</h3>
+            <h2>Join the Grove!</h2>
+            <p>start your journey with us</p>
+          </div>
+
+          <div class="create-account-container">
+            <h2>Create Account</h2>
+            <div class="link-login-icon">
+              <img src="./images/facebook-logo.svg" alt="facebook-logo" />
+              <img src="./images/google.svg" alt="google-logo" />
+              <img src="./images/linkedin.png" alt="linkedin-logo" />
+            </div>
+
+            <div class="divider-text">
+              <span>or use your email for registration</span>
+            </div>
+
+            <div class="form-input">
+              <input type="text" name="name" id="name" placeholder="FullName" />
+              <input type="email" name="email" id="email" placeholder="Email" />
+              <input
+                type="password"
+                name="password"
+                id="password"
+                placeholder="Password"
+              />
+              <div class="agree-terms">
+                <input type="checkbox" name="agree" id="agree" />
+                <span>I agree to the terms & condition</span>
+              </div>
+
+              <div class="btn-container">
+                <button class="btn">Sign Up</button>
+              </div>
+
+              <div class="add">
+                <span>Already have an account?</span>
+                <a href="#">Login</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

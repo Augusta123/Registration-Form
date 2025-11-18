@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <link rel="stylesheet" href="signup.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="card-container">
+      <div class="left-panel-container">
+        <div class="left-panel-content">
+          <h2>Welcome Back!</h2>
+          <p>We're glad to see you again. Log in to continue your adventure!</p>
+        </div>
+
+        <div class="left-panel-btn">
+          <button class="btn" id="sign-up-btn">CREATE ACCOUNT</button>
+        </div>
+      </div>
+
+      <!-- right panel -->
+      <form action="#" class="form-container">
+        <div class="mobile-view">
+          <div class="mobile-details">
+            <p>Welcome back! Please login to your account</p>
+          </div>
+
+          <div class="create-account-container">
+            <h2>Sign In</h2>
+            <div class="link-login-icon">
+              <img src="./images/facebook-logo.svg" alt="facebook-logo" />
+              <img src="./images/google.svg" alt="google-logo" />
+              <img src="./images/linkedin.png" alt="linkedin-logo" />
+            </div>
+
+            <div class="divider-text">
+              <span>or use your email to login</span>
+            </div>
+
+            <div class="form-input">
+              <input type="text" name="name" id="name" placeholder="FullName"/>
+              <input type="email" name="email" id="email" placeholder="Email"/>
+
+              <div class="forgot-password">
+                <a href="">Forgot password?</a>
+              </div>
+
+              <div class="btn-container">
+                <button class="btn">Sign In</button>
+              </div>
+
+              <div class="add">
+                <span>Don't have an account?</span>
+                <a href="#">Register</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
